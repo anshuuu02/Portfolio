@@ -358,16 +358,25 @@ section {
     order: 2;
 }
 
+
 .project-image {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    height: 280px;
+    /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+    height: 280px;        /* fixed height */
     border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 4rem;
+    overflow: hidden;     /* ensures image stays inside */
     box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+    flex: 1;
 }
+
+.project-image img {
+    width: 120%;          /* fill width */
+    height: 120%;         /* fill height */
+    object-fit: cover;    /* cover entire div, keeps aspect ratio */
+    border-radius: 8px;   /* same as parent */
+    display: block;       /* remove extra inline spacing */
+}
+
+
 
 .project-details h3 {
     font-size: 1.8rem;
